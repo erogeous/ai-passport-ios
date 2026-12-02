@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>随身管家</title>
+  <rect width="1024" height="1024" fill="#0c2028"/>
+  <rect x="254" y="128" width="516" height="768" rx="108" fill="#253e46" stroke="#57757c" stroke-width="20"/>
+  <rect x="432" y="185" width="160" height="47" rx="23.5" fill="#0c2028"/>
+  <rect x="318" y="281" width="388" height="370" rx="54" fill="#111f2d"/>
+  <path d="M364 571c0-41 34-75 75-75s75 34 75 75v11H364z" fill="#6ef0a8"/>
+  <circle cx="439" cy="435" r="44" fill="#6ef0a8"/>
+  <path d="M553 435h99m-99 58h75" fill="none" stroke="#9bbdb6" stroke-width="19" stroke-linecap="round"/>
+  <circle cx="350" cy="750" r="18" fill="#6ef0a8"/>
+  <path d="m617 794 53-53m-17 82 34-34" fill="none" stroke="#91aeb1" stroke-width="18" stroke-linecap="round"/>
+</svg>

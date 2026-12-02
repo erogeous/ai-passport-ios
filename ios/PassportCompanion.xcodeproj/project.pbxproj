@@ -1,0 +1,232 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100000000000000000001 /* PassportCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000001 /* PassportCompanionApp.swift */; };
+		A00100000000000000000002 /* PassportLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000002 /* PassportLink.swift */; };
+		A00100000000000000000003 /* PassportSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000003 /* PassportSnapshot.swift */; };
+		A00100000000000000000004 /* ScheduleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000004 /* ScheduleStore.swift */; };
+		A00100000000000000000005 /* TravelParsing.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000005 /* TravelParsing.swift */; };
+		A00100000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000006 /* Assets.xcassets */; };
+		A00100000000000000000009 /* VoiceInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00200000000000000000009 /* VoiceInput.swift */; };
+		A0010000000000000000000A /* CardProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0020000000000000000000A; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00200000000000000000001 /* PassportCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassportCompanionApp.swift; sourceTree = "<group>"; };
+		A00200000000000000000002 /* PassportLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassportLink.swift; sourceTree = "<group>"; };
+		A00200000000000000000003 /* PassportSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassportSnapshot.swift; sourceTree = "<group>"; };
+		A00200000000000000000004 /* ScheduleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleStore.swift; sourceTree = "<group>"; };
+		A00200000000000000000005 /* TravelParsing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelParsing.swift; sourceTree = "<group>"; };
+		A00200000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00200000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00200000000000000000008 /* PassportCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PassportCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00200000000000000000009 /* VoiceInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInput.swift; sourceTree = "<group>"; };
+		A0020000000000000000000A /* CardProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardProfile.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00500000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00300000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00300000000000000000002 /* PassportCompanion */,
+				A00300000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00300000000000000000002 /* PassportCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000001 /* PassportCompanionApp.swift */,
+				A00200000000000000000002 /* PassportLink.swift */,
+				A00200000000000000000003 /* PassportSnapshot.swift */,
+				A00200000000000000000004 /* ScheduleStore.swift */,
+				A00200000000000000000005 /* TravelParsing.swift */,
+				A00200000000000000000009 /* VoiceInput.swift */,
+				A0020000000000000000000A /* CardProfile.swift */,
+				A00200000000000000000006 /* Assets.xcassets */,
+				A00200000000000000000007 /* Info.plist */,
+			);
+			path = PassportCompanion;
+			sourceTree = "<group>";
+		};
+		A00300000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00200000000000000000008 /* PassportCompanion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00400000000000000000001 /* PassportCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00800000000000000000002 /* Build configuration list for PBXNativeTarget "PassportCompanion" */;
+			buildPhases = (
+				A00500000000000000000001 /* Sources */,
+				A00500000000000000000002 /* Frameworks */,
+				A00500000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PassportCompanion;
+			productName = PassportCompanion;
+			productReference = A00200000000000000000008 /* PassportCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00600000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A00800000000000000000001 /* Build configuration list for PBXProject "PassportCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = A00300000000000000000001;
+			productRefGroup = A00300000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00400000000000000000001 /* PassportCompanion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00500000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000006 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00500000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100000000000000000001 /* PassportCompanionApp.swift in Sources */,
+				A00100000000000000000002 /* PassportLink.swift in Sources */,
+				A00100000000000000000003 /* PassportSnapshot.swift in Sources */,
+				A00100000000000000000004 /* ScheduleStore.swift in Sources */,
+				A00100000000000000000005 /* TravelParsing.swift in Sources */,
+				A00100000000000000000009 /* VoiceInput.swift in Sources */,
+				A0010000000000000000000A /* CardProfile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00700000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A00700000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A00700000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PassportCompanion/Info.plist;
+				MARKETING_VERSION = 1.6;
+				PRODUCT_BUNDLE_IDENTIFIER = local.aipassport.companion;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00700000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PassportCompanion/Info.plist;
+				MARKETING_VERSION = 1.6;
+				PRODUCT_BUNDLE_IDENTIFIER = local.aipassport.companion;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00800000000000000000001 /* Build configuration list for PBXProject "PassportCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00700000000000000000001 /* Debug */,
+				A00700000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00800000000000000000002 /* Build configuration list for PBXNativeTarget "PassportCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00700000000000000000003 /* Debug */,
+				A00700000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00600000000000000000001 /* Project object */;
+}
